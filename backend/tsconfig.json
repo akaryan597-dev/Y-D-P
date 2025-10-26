@@ -2,14 +2,14 @@
   "compilerOptions": {
     "target": "ES2022",
     "module": "CommonJS",
-    "outDir": "dist",
-    "rootDir": "backend",
+    "outDir": "../dist",
+    "rootDir": "./",
     "strict": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
     "resolveJsonModule": true,
     "types": ["node"]
   },
-  "include": ["backend/**/*"],
-  "exclude": ["node_modules", "frontend"]
+  "include": ["**/*.ts"],
+  "exclude": ["node_modules"]
 }
